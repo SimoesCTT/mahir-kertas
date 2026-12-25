@@ -1,0 +1,1057 @@
+{
+  "name": "Mahir Kertas question bank",
+  "levels": [
+    "Darjah 1",
+    "Darjah 2",
+    "Darjah 3",
+    "Darjah 4",
+    "Darjah 5",
+    "Darjah 6",
+    "Menengah 1",
+    "Menengah 2"
+  ],
+  "topics": [
+    "Campuran Semua Topik",
+    "Perbendaharaan Kata",
+    "Tatabahasa",
+    "Peribahasa",
+    "Penjodoh Bilangan",
+    "Pemahaman"
+  ],
+  "items": [
+    {
+      "kind": "sinonim",
+      "tier": 0,
+      "prompt": "gembira",
+      "answer": "suka",
+      "distractors": [
+        "sedih",
+        "marah",
+        "letih"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 0,
+      "prompt": "besar",
+      "answer": "luas",
+      "distractors": [
+        "kecil",
+        "sempit",
+        "pendek"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 0,
+      "prompt": "cepat",
+      "answer": "pantas",
+      "distractors": [
+        "lambat",
+        "perlahan",
+        "diam"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 0,
+      "prompt": "cantik",
+      "answer": "indah",
+      "distractors": [
+        "hodoh",
+        "kotor",
+        "gelap"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 0,
+      "prompt": "berani",
+      "answer": "gagah",
+      "distractors": [
+        "takut",
+        "lemah",
+        "malu"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 0,
+      "prompt": "panas",
+      "answer": "sejuk",
+      "distractors": [
+        "hangat",
+        "terik",
+        "kering"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 0,
+      "prompt": "tinggi",
+      "answer": "rendah",
+      "distractors": [
+        "panjang",
+        "lebar",
+        "tebal"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 0,
+      "prompt": "rajin",
+      "answer": "malas",
+      "distractors": [
+        "pandai",
+        "kuat",
+        "cepat"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 0,
+      "prompt": "siang",
+      "answer": "malam",
+      "distractors": [
+        "pagi",
+        "petang",
+        "tengah hari"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 0,
+      "prompt": "buka",
+      "answer": "tutup",
+      "distractors": [
+        "angkat",
+        "tolak",
+        "tarik"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 1,
+      "prompt": "bijak",
+      "answer": "pandai",
+      "distractors": [
+        "bodoh",
+        "nakal",
+        "sombong"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 1,
+      "prompt": "sayang",
+      "answer": "kasih",
+      "distractors": [
+        "benci",
+        "marah",
+        "cemburu"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 1,
+      "prompt": "jalan",
+      "answer": "laluan",
+      "distractors": [
+        "dinding",
+        "bumbung",
+        "lantai"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 1,
+      "prompt": "berkata",
+      "answer": "berucap",
+      "distractors": [
+        "berdiam",
+        "mendengar",
+        "melihat"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 1,
+      "prompt": "susah",
+      "answer": "payah",
+      "distractors": [
+        "senang",
+        "mudah",
+        "ringan"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 1,
+      "prompt": "kaya",
+      "answer": "miskin",
+      "distractors": [
+        "mewah",
+        "berjaya",
+        "terkenal"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 1,
+      "prompt": "awal",
+      "answer": "lewat",
+      "distractors": [
+        "pantas",
+        "segera",
+        "tepat"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 1,
+      "prompt": "berani",
+      "answer": "penakut",
+      "distractors": [
+        "gagah",
+        "perkasa",
+        "tabah"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 1,
+      "prompt": "penuh",
+      "answer": "kosong",
+      "distractors": [
+        "padat",
+        "sesak",
+        "berat"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 1,
+      "prompt": "dekat",
+      "answer": "jauh",
+      "distractors": [
+        "hampir",
+        "rapat",
+        "bersebelahan"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 2,
+      "prompt": "tekun",
+      "answer": "bersungguh-sungguh",
+      "distractors": [
+        "sambil lewa",
+        "tergesa-gesa",
+        "bermain-main"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 2,
+      "prompt": "waspada",
+      "answer": "berhati-hati",
+      "distractors": [
+        "cuai",
+        "lalai",
+        "terburu-buru"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 2,
+      "prompt": "masyhur",
+      "answer": "terkenal",
+      "distractors": [
+        "terpinggir",
+        "tersembunyi",
+        "dilupakan"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 2,
+      "prompt": "azim",
+      "answer": "tekad yang kuat",
+      "distractors": [
+        "keraguan",
+        "kelemahan",
+        "ketakutan"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 2,
+      "prompt": "lestari",
+      "answer": "berkekalan",
+      "distractors": [
+        "sementara",
+        "rosak",
+        "hilang"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 2,
+      "prompt": "sederhana",
+      "answer": "berlebihan",
+      "distractors": [
+        "seimbang",
+        "biasa",
+        "cukup"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 2,
+      "prompt": "telus",
+      "answer": "kabur",
+      "distractors": [
+        "jelas",
+        "nyata",
+        "terang"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 2,
+      "prompt": "gigih",
+      "answer": "putus asa",
+      "distractors": [
+        "tabah",
+        "cekal",
+        "berusaha"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 2,
+      "prompt": "harmoni",
+      "answer": "bercelaru",
+      "distractors": [
+        "sejahtera",
+        "aman",
+        "mesra"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 2,
+      "prompt": "jimat",
+      "answer": "boros",
+      "distractors": [
+        "cermat",
+        "berhemat",
+        "berjaga-jaga"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 3,
+      "prompt": "wibawa",
+      "answer": "pengaruh dan kehormatan",
+      "distractors": [
+        "kelemahan diri",
+        "kekayaan semata-mata",
+        "populariti sementara"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 3,
+      "prompt": "iltizam",
+      "answer": "komitmen yang bersungguh-sungguh",
+      "distractors": [
+        "sikap acuh tak acuh",
+        "janji kosong",
+        "keputusan tergesa-gesa"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 3,
+      "prompt": "muafakat",
+      "answer": "persetujuan bersama",
+      "distractors": [
+        "pertikaian",
+        "keputusan sepihak",
+        "salah faham"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 3,
+      "prompt": "saksama",
+      "answer": "adil dan seimbang",
+      "distractors": [
+        "berat sebelah",
+        "memihak",
+        "sewenang-wenangnya"
+      ]
+    },
+    {
+      "kind": "sinonim",
+      "tier": 3,
+      "prompt": "tuntas",
+      "answer": "lengkap dan menyeluruh",
+      "distractors": [
+        "separuh jalan",
+        "terbatas",
+        "samar-samar"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 3,
+      "prompt": "konsisten",
+      "answer": "berubah-ubah",
+      "distractors": [
+        "tetap",
+        "tekal",
+        "berterusan"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 3,
+      "prompt": "objektif",
+      "answer": "subjektif",
+      "distractors": [
+        "berasaskan fakta",
+        "tidak memihak",
+        "terbuka"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 3,
+      "prompt": "proaktif",
+      "answer": "reaktif",
+      "distractors": [
+        "mendahului",
+        "bersedia awal",
+        "berinisiatif"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 3,
+      "prompt": "integriti",
+      "answer": "kecurangan",
+      "distractors": [
+        "kejujuran",
+        "amanah",
+        "ketelusan"
+      ]
+    },
+    {
+      "kind": "antonim",
+      "tier": 3,
+      "prompt": "dinamik",
+      "answer": "statik",
+      "distractors": [
+        "aktif",
+        "berkembang",
+        "bertenaga"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 0,
+      "prompt": "buku",
+      "answer": "buah",
+      "distractors": [
+        "ekor",
+        "helai",
+        "batang"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 0,
+      "prompt": "kucing",
+      "answer": "ekor",
+      "distractors": [
+        "buah",
+        "keping",
+        "utas"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 0,
+      "prompt": "kertas",
+      "answer": "helai",
+      "distractors": [
+        "ekor",
+        "biji",
+        "utas"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 0,
+      "prompt": "pensel",
+      "answer": "batang",
+      "distractors": [
+        "helai",
+        "ekor",
+        "keping"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 0,
+      "prompt": "telur",
+      "answer": "biji",
+      "distractors": [
+        "batang",
+        "helai",
+        "ekor"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 1,
+      "prompt": "kereta",
+      "answer": "buah",
+      "distractors": [
+        "ekor",
+        "utas",
+        "helai"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 1,
+      "prompt": "rantai",
+      "answer": "utas",
+      "distractors": [
+        "buah",
+        "batang",
+        "keping"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 1,
+      "prompt": "roti",
+      "answer": "keping",
+      "distractors": [
+        "ekor",
+        "utas",
+        "batang"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 1,
+      "prompt": "bunga",
+      "answer": "kuntum",
+      "distractors": [
+        "helai",
+        "biji",
+        "ekor"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 1,
+      "prompt": "surat",
+      "answer": "pucuk",
+      "distractors": [
+        "buah",
+        "batang",
+        "utas"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 2,
+      "prompt": "kapal",
+      "answer": "buah",
+      "distractors": [
+        "ekor",
+        "helai",
+        "utas"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 2,
+      "prompt": "cincin",
+      "answer": "bentuk",
+      "distractors": [
+        "buah",
+        "keping",
+        "batang"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 2,
+      "prompt": "gunting",
+      "answer": "bilah",
+      "distractors": [
+        "helai",
+        "ekor",
+        "utas"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 2,
+      "prompt": "pisang",
+      "answer": "sikat",
+      "distractors": [
+        "buah",
+        "biji",
+        "helai"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 2,
+      "prompt": "anggur",
+      "answer": "gugus",
+      "distractors": [
+        "sikat",
+        "keping",
+        "batang"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 3,
+      "prompt": "pantun",
+      "answer": "rangkap",
+      "distractors": [
+        "pucuk",
+        "kuntum",
+        "bilah"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 3,
+      "prompt": "benang",
+      "answer": "lembar",
+      "distractors": [
+        "utas",
+        "bentuk",
+        "gugus"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 3,
+      "prompt": "gunung",
+      "answer": "buah",
+      "distractors": [
+        "ekor",
+        "bilah",
+        "rangkap"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 3,
+      "prompt": "sungai",
+      "answer": "batang",
+      "distractors": [
+        "helai",
+        "kuntum",
+        "pucuk"
+      ]
+    },
+    {
+      "kind": "penjodoh",
+      "tier": 3,
+      "prompt": "api",
+      "answer": "puntung",
+      "distractors": [
+        "bilah",
+        "lembar",
+        "sikat"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 0,
+      "prompt": "bagai aur dengan tebing",
+      "answer": "saling membantu antara satu sama lain",
+      "distractors": [
+        "bermusuhan",
+        "tidak peduli",
+        "berjalan jauh"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 0,
+      "prompt": "rajin pangkal pandai",
+      "answer": "kerajinan membawa kepada kepandaian",
+      "distractors": [
+        "kepandaian tanpa usaha",
+        "malas itu baik",
+        "pandai kerana nasib"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 0,
+      "prompt": "seperti katak di bawah tempurung",
+      "answer": "sempit pengetahuan dan pengalaman",
+      "distractors": [
+        "suka bersembunyi",
+        "pandai berenang",
+        "hidup di kampung"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 1,
+      "prompt": "melentur buluh biarlah dari rebungnya",
+      "answer": "mendidik anak sejak kecil",
+      "distractors": [
+        "menebang buluh",
+        "bekerja di ladang",
+        "membuat bakul"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 1,
+      "prompt": "sikit-sikit lama-lama jadi bukit",
+      "answer": "usaha kecil yang berterusan membuahkan hasil besar",
+      "distractors": [
+        "bukit itu tinggi",
+        "kerja mesti cepat",
+        "simpan batu"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 1,
+      "prompt": "bagai isi dengan kuku",
+      "answer": "sangat rapat dan tidak terpisah",
+      "distractors": [
+        "selalu bergaduh",
+        "jauh berjauhan",
+        "tidak kenal"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 1,
+      "prompt": "hendak seribu daya, tak hendak seribu dalih",
+      "answer": "orang yang mahu berusaha akan mencari jalan",
+      "distractors": [
+        "alasan itu penting",
+        "daya itu seribu",
+        "jangan berusaha"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 2,
+      "prompt": "air yang tenang jangan disangka tiada buaya",
+      "answer": "orang yang pendiam mungkin berbahaya",
+      "distractors": [
+        "sungai itu dalam",
+        "buaya suka air tenang",
+        "jangan mandi sungai"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 2,
+      "prompt": "bagai menatang minyak yang penuh",
+      "answer": "menjaga dengan penuh berhati-hati",
+      "distractors": [
+        "membawa minyak",
+        "minyak itu tumpah",
+        "kerja yang mudah"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 2,
+      "prompt": "sesal dahulu pendapatan, sesal kemudian tidak berguna",
+      "answer": "fikir dahulu sebelum bertindak",
+      "distractors": [
+        "menyesal itu baik",
+        "pendapatan itu penting",
+        "bertindak tanpa fikir"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 2,
+      "prompt": "di mana bumi dipijak, di situ langit dijunjung",
+      "answer": "menghormati adat tempat yang didiami",
+      "distractors": [
+        "berjalan di bumi",
+        "melihat langit",
+        "pindah randah"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 3,
+      "prompt": "bagai enau dalam belukar, melepaskan pucuk masing-masing",
+      "answer": "pentingkan diri sendiri tanpa mempedulikan orang lain",
+      "distractors": [
+        "bekerjasama erat",
+        "hidup di hutan",
+        "menanam pokok"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 3,
+      "prompt": "tak lapuk dek hujan, tak lekang dek panas",
+      "answer": "adat atau kebenaran yang kekal tidak berubah",
+      "distractors": [
+        "benda yang rosak",
+        "cuaca yang berubah",
+        "pakaian yang lama"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 3,
+      "prompt": "bagai anjing dengan kucing",
+      "answer": "selalu bertengkar dan tidak sefahaman",
+      "distractors": [
+        "sangat mesra",
+        "haiwan peliharaan",
+        "bermain bersama"
+      ]
+    },
+    {
+      "kind": "peribahasa",
+      "tier": 3,
+      "prompt": "kalah jadi abu, menang jadi arang",
+      "answer": "kedua-dua pihak rugi dalam pertengkaran",
+      "distractors": [
+        "api yang marak",
+        "menang itu untung",
+        "abu itu ringan"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 0,
+      "prompt": "Pilih ayat yang betul.",
+      "answer": "Ali membaca buku di perpustakaan.",
+      "distractors": [
+        "Ali buku membaca di perpustakaan.",
+        "Membaca Ali buku perpustakaan di.",
+        "Buku Ali di membaca perpustakaan."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 0,
+      "prompt": "\"_____ pergi ke sekolah.\" Kata ganti nama yang sesuai ialah",
+      "answer": "Saya",
+      "distractors": [
+        "Mereka",
+        "Dia",
+        "Kamu semua"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 0,
+      "prompt": "Kata kerja dalam ayat \"Ibu memasak nasi.\" ialah",
+      "answer": "memasak",
+      "distractors": [
+        "Ibu",
+        "nasi",
+        "di dapur"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 0,
+      "prompt": "\"Aisyah _____ Wei Ming belajar bersama.\" Kata hubung yang betul ialah",
+      "answer": "dan",
+      "distractors": [
+        "tetapi",
+        "kerana",
+        "atau"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 0,
+      "prompt": "Imbuhan yang betul: \"Adik _____main bola di padang.\"",
+      "answer": "ber",
+      "distractors": [
+        "me",
+        "ter",
+        "di"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 1,
+      "prompt": "Pilih ayat yang menggunakan kata sendi yang betul.",
+      "answer": "Buku itu terletak di atas meja.",
+      "distractors": [
+        "Buku itu terletak pada atas meja.",
+        "Buku itu terletak dari atas meja.",
+        "Buku itu terletak ke atas meja."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 1,
+      "prompt": "\"Pelajar itu rajin, _____ dia berjaya.\" Kata hubung yang sesuai ialah",
+      "answer": "oleh itu",
+      "distractors": [
+        "tetapi",
+        "walaupun",
+        "sambil"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 1,
+      "prompt": "Kata adjektif dalam ayat \"Bunga itu sangat harum.\" ialah",
+      "answer": "harum",
+      "distractors": [
+        "bunga",
+        "itu",
+        "sangat"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 1,
+      "prompt": "Imbuhan yang betul: \"Guru _____ajar kami Bahasa Melayu.\"",
+      "answer": "meng",
+      "distractors": [
+        "ber",
+        "ter",
+        "pe"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 1,
+      "prompt": "Ayat pasif yang betul bagi \"Ali membaca buku itu.\" ialah",
+      "answer": "Buku itu dibaca oleh Ali.",
+      "distractors": [
+        "Buku itu membaca Ali.",
+        "Ali dibaca buku itu.",
+        "Buku itu oleh Ali membaca."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 2,
+      "prompt": "Pilih ayat yang betul dari segi tatabahasa.",
+      "answer": "Para pelajar sedang mengulang kaji pelajaran.",
+      "distractors": [
+        "Para pelajar-pelajar sedang mengulang kaji pelajaran.",
+        "Pelajar-pelajar sedang mengulangkaji pelajaran-pelajaran.",
+        "Para pelajar sedang mengulang kaji pelajaran-pelajaran."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 2,
+      "prompt": "\"Walaupun hujan lebat, _____ perlawanan diteruskan.\" Kata yang sesuai ialah",
+      "answer": "namun",
+      "distractors": [
+        "kerana",
+        "supaya",
+        "agar"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 2,
+      "prompt": "Kata nama abstrak dalam senarai berikut ialah",
+      "answer": "kejujuran",
+      "distractors": [
+        "meja",
+        "buku",
+        "sekolah"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 2,
+      "prompt": "Imbuhan yang betul: \"Ke_____an murid itu membanggakan sekolah.\"",
+      "answer": "jaya",
+      "distractors": [
+        "raji",
+        "panda",
+        "bera"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 2,
+      "prompt": "Ayat yang menggunakan kata majmuk yang betul ialah",
+      "answer": "Dia berterima kasih kepada gurunya.",
+      "distractors": [
+        "Dia terima berterima kasih gurunya.",
+        "Dia berterimakasih kepada gurunya.",
+        "Dia kasih berterima kepada gurunya."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 3,
+      "prompt": "Pilih ayat yang paling tepat.",
+      "answer": "Mesyuarat itu ditangguhkan kerana ketiadaan korum.",
+      "distractors": [
+        "Mesyuarat itu ditangguhkan sebab ketiadaan korum.",
+        "Mesyuarat itu ditangguh kerana korum tiada.",
+        "Mesyuarat itu ditangguhkan oleh kerana ketiadaan korum."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 3,
+      "prompt": "Ayat songsang yang betul ialah",
+      "answer": "Cantik sungguh pemandangan itu.",
+      "distractors": [
+        "Pemandangan cantik itu sungguh.",
+        "Sungguh pemandangan cantik itu.",
+        "Itu pemandangan sungguh cantik."
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 3,
+      "prompt": "Penggunaan kata sendi yang betul ialah",
+      "answer": "berdasarkan kepada bukti",
+      "distractors": [
+        "berdasarkan pada bukti",
+        "berdasarkan dari bukti",
+        "berdasarkan dengan bukti"
+      ]
+    },
+    {
+      "kind": "tatabahasa",
+      "tier": 3,
+      "prompt": "Kata bilangan yang betul ialah",
+      "answer": "beberapa orang pelajar",
+      "distractors": [
+        "beberapa pelajar-pelajar",
+        "beberapa orang pelajar-pelajar",
+        "beberapa para pelajar"
+      ]
+    }
+  ]
+}
