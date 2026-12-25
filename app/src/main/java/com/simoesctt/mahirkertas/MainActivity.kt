@@ -2,6 +2,7 @@ package com.simoesctt.mahirkertas
 
 import android.app.Activity
 import android.content.Intent
+import android.net.Uri
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.pdf.PdfDocument
@@ -16,11 +17,15 @@ import android.print.PrintManager
 import android.view.ViewGroup
 import android.widget.ArrayAdapter
 import android.widget.Button
+import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.Spinner
 import android.widget.TextView
 import java.io.FileOutputStream
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 class MainActivity : Activity() {
     private lateinit var output: TextView
@@ -28,6 +33,16 @@ class MainActivity : Activity() {
     private lateinit var topicSpinner: Spinner
     private var paper: Paper? = null
     private var showKey = false
+    private lateinit var status: TextView
+    private val prefs by lazy { getSharedPreferences("mahir", MODE_PRIVATE) }
+    private fun today(): String = SimpleDateFormat("yyyyMMdd", Locale.US).format(Date())
+    private fun thisMonth(): String = SimpleDateFormat("yyyyMM", Locale.US).format(Date())
+    private fun isPro(): Boolean = ProGate.isProActive(prefs.getString("pro_until", null), thisMonth())
+    private fun papersToday(): Int = if (prefs.getString("papers_date", "") == today()) prefs.getInt("papers_count", 0) else 0
+    private fun refreshStatus() {
+        status.text = if (isPro()) "Pro aktif sehingga akhir bulan ${prefs.getString("pro_until", "")} — semua peringkat, semua topik, tanpa had."
+        else "Percuma: Darjah 1-3, Campuran + Perbendaharaan Kata, ${papersToday()}/${ProGate.FREE_PAPERS_PER_DAY} kertas hari ini. Pro US$4.99/sebulan: semua peringkat dan topik, tanpa had."
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -48,7 +63,7 @@ class MainActivity : Activity() {
         })
         levelSpinner = Spinner(this).apply {
             adapter = ArrayAdapter(this@MainActivity, android.R.layout.simple_spinner_dropdown_item, PaperGenerator.levels)
-            setSelection(5)
+            setSelection(2)
         }
         topicSpinner = Spinner(this).apply {
             adapter = ArrayAdapter(this@MainActivity, android.R.layout.simple_spinner_dropdown_item, PaperGenerator.topics)
@@ -66,6 +81,30 @@ class MainActivity : Activity() {
         row2.addView(button("Kongsi") { share() })
         row2.addView(button("Cetak / PDF") { printPaper() })
         root.addView(row2)
+        status = TextView(this).apply { textSize = 14f; setTextColor(Color.rgb(240, 200, 90)); setPadding(8, 16, 8, 8) }
+        root.addView(status)
+        val row3 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        row3.addView(button("Naik Taraf Pro US$4.99/bln") {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(ProGate.STRIPE_PRO_URL)))
+        })
+        root.addView(row3)
+        val codeInput = EditText(this).apply {
+            hint = "Kod buka Pro (dari e-mel selepas bayaran)"
+            setTextColor(Color.WHITE); setHintTextColor(Color.GRAY)
+        }
+        val row4 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        row4.addView(codeInput, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 2f))
+        row4.addView(button("Buka Pro") {
+            val until = ProGate.unlockUntil(codeInput.text.toString(), thisMonth())
+            if (until != null) {
+                prefs.edit().putString("pro_until", until).apply()
+                output.text = "Pro dibuka sehingga akhir bulan $until. Terima kasih!"
+            } else {
+                output.text = "Kod tidak sah atau telah tamat. Selepas bayaran Stripe, kod dihantar melalui e-mel; sokongan: amexsimoes@gmail.com"
+            }
+            refreshStatus()
+        })
+        root.addView(row4)
 
         output = TextView(this).apply {
             textSize = 15f
@@ -87,6 +126,15 @@ class MainActivity : Activity() {
     }
 
     private fun generate() {
+        val level = levelSpinner.selectedItem as String
+        val topic = topicSpinner.selectedItem as String
+        val reason = ProGate.blockReason(level, topic, papersToday(), isPro())
+        if (reason != null) {
+            output.text = reason + "\n\nTekan 'Naik Taraf Pro' untuk melanggan US$4.99/sebulan, kemudian masukkan kod buka yang dihantar melalui e-mel."
+            refreshStatus()
+            return
+        }
+        prefs.edit().putString("papers_date", today()).putInt("papers_count", papersToday() + 1).apply()
         paper = PaperGenerator.generate(
             levelSpinner.selectedItem as String,
             topicSpinner.selectedItem as String,
@@ -94,6 +142,7 @@ class MainActivity : Activity() {
         )
         showKey = false
         render()
+        refreshStatus()
     }
 
     private fun render() {

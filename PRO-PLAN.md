@@ -1,25 +1,24 @@
-# Mahir Kertas Pro — v1.1 plan
+# Mahir Kertas Pro — v1.1 (live)
 
-Price: **US$4.99/month**, Singapore Stripe payment link (to be created in the
-signed-in Stripe dashboard; no link exists yet, so nothing is sold yet).
+Price: **US$4.99/month**, Singapore Stripe: https://buy.stripe.com/cNi5kwbuT4tP1Bn9XRbbG0x
 
-## Free (v1.0 launch, and v1.1 free tier)
-- Darjah 1–3, Campuran + Perbendaharaan Kata topics
+## Free
+- Darjah 1-3, Campuran + Perbendaharaan Kata
 - 3 papers per day
 - Answer key (Skema), share, print/PDF
 
-## Pro (v1.1)
-- All levels Darjah 1–6 + Menengah 1–2, all topics
-- Unlimited papers
-- New question-bank drops first
+## Pro
+- All levels Darjah 1-6 + Menengah 1-2, all topics, unlimited papers
 
-## Gating
-`ProGate.kt` holds the tier rules (free levels/topics/daily cap) and is unit
-tested. It is deliberately NOT wired into MainActivity in v1.0: the launch
-build is fully free, and limits only switch on in v1.1 once the Stripe link
-is real and verified, so nobody is charged for the same free APK.
-Unlock in v1.1: buyer pays via Stripe link, receives unlock code by email
-(support amexsimoes@gmail.com), enters it in-app; code checked offline
-against a rotating monthly code list shipped in updates. Honest limit:
-offline codes can be shared; acceptable at this price, revisit with a
+## Gating and fulfilment (implemented v1.1.0, versionCode 2)
+`ProGate.kt` is wired into MainActivity: level/topic/daily-cap checks with
+Malay upsell messages, status line, "Naik Taraf Pro" button opening the
+Stripe link, and an unlock-code field. Codes are monthly
+(MKyyyymm-XXXX-XXXX-XXXX, 12 random chars); only SHA-256 hashes ship in the
+app, the code list is private and never committed. A code unlocks until the
+end of its month, checked offline.
+Fulfilment: on Stripe payment, email the buyer the current + next month
+codes for the first payment (covers the paid month), then that month's code
+on each renewal. Support: amexsimoes@gmail.com. Honest limit: a monthly code
+can be shared within its month; acceptable at this price, revisit with a
 server check only if sales warrant rent.

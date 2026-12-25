@@ -9,7 +9,7 @@ Buku Siri Mahir (Apple): https://books.apple.com/us/artist/herni-binte-mohamed/6
 ## Halaman Herni Binte Mohamed
 Assalamualaikum cikgu-cikgu dan ibu bapa. Saya kongsikan aplikasi baharu kami, Mahir Kertas — penjana kertas latihan Bahasa Melayu untuk Darjah 1 hingga Menengah 2.
 
-Pilih peringkat dan topik, aplikasi akan jana kertas baharu dengan 20 soalan aneka pilihan dan 5 soalan berstruktur, lengkap dengan skema jawapan. Boleh kongsi terus atau cetak sebagai PDF untuk kelas dan latihan di rumah. Aplikasi ini berfungsi sepenuhnya di luar talian dan percuma.
+Pilih peringkat dan topik, aplikasi akan jana kertas baharu dengan 20 soalan aneka pilihan dan 5 soalan berstruktur, lengkap dengan skema jawapan. Boleh kongsi terus atau cetak sebagai PDF untuk kelas dan latihan di rumah. Aplikasi ini berfungsi di luar talian. Percuma untuk Darjah 1-3 (Campuran + Perbendaharaan Kata, 3 kertas sehari); Pro US$4.99/sebulan membuka semua peringkat dan topik tanpa had, kod buka dihantar melalui e-mel selepas bayaran.
 
 Muat turun percuma untuk Android:
 Payhip: https://payhip.com/b/VatPW
