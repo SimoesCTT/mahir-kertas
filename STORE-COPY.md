@@ -1,7 +1,9 @@
 # Mahir Kertas — store copy (Payhip / itch.io)
 
 Title: Mahir Kertas — Penjana Kertas Latihan Bahasa Melayu (Android)
-Price: Free launch. Pro US$4.99/month planned v1.1 (not yet buyable).
+Price: Free launch. Pro US$4.99/month: https://buy.stripe.com/cNi5kwbuT4tP1Bn9XRbbG0x
+Payhip: https://payhip.com/b/VatPW
+itch.io: https://amexsimoesgmailcom.itch.io/mahir-kertas
 Support: amexsimoes@gmail.com. No refund policy wording.
 
 Description (Malay first, English below):
