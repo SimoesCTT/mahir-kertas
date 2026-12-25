@@ -1,0 +1,24 @@
+# Mahir Kertas — store copy (Payhip / itch.io)
+
+Title: Mahir Kertas — Penjana Kertas Latihan Bahasa Melayu (Android)
+Price: Free launch. Pro US$4.99/month planned v1.1 (not yet buyable).
+Support: amexsimoes@gmail.com. No refund policy wording.
+
+Description (Malay first, English below):
+Mahir Kertas menjana kertas latihan Bahasa Melayu baharu setiap kali —
+Darjah 1 hingga Menengah 2, topik perbendaharaan kata, tatabahasa,
+peribahasa, penjodoh bilangan, pemahaman atau campuran. Setiap kertas:
+20 soalan aneka pilihan + 5 soalan berstruktur, skema jawapan, kongsi
+atau cetak sebagai PDF. Sepenuhnya luar talian; tiada akaun, tiada awan,
+tiada penjejakan. Siri Mahir Bahasa Melayu oleh Herni Binte Mohamed,
+diterbitkan oleh OLYSSIPO. Bahan asal untuk latihan; bukan kertas rasmi
+MOE/SEAB.
+
+Mahir Kertas generates a fresh Malay practice paper every time — Primary 1
+to Secondary 2, vocabulary, grammar, proverbs, classifiers, comprehension
+or mixed. Each paper: 20 MCQs + 5 structured questions, answer key,
+share or print to PDF. Fully offline; no account, no cloud, no tracking.
+
+File: mahir-kertas-1.0.0-signed.apk (646,261 bytes)
+Cover: cover.png (1600x1600)
+Tags: bahasa melayu, malay, exam, worksheet, education, android, offline
